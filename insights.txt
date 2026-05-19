@@ -1,0 +1,10 @@
+DATA INSIGHTS
+
+1. Students who study more hours tend to score higher marks.
+2. Attendance has a strong positive impact on marks.
+3. Most students score between 80–95, indicating good overall performance.
+4. Few students with low study hours have lower marks.
+5. No major outliers detected in the dataset.
+
+Conclusion:
+Study time and attendance are key factors influencing student performance.
